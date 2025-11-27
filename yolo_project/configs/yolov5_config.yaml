@@ -1,0 +1,29 @@
+# YOLOv5 训练参数配置 (基于 Ultralytics 引擎)
+
+# 训练轮数
+epochs: 50
+
+# 批次大小 (如果显存不足，请调小此数值，如 8 或 4)
+batch: 16
+
+# 输入图像尺寸
+imgsz: 640
+
+# 训练设备: '0' (GPU), 'cpu', 'mps' (Mac M1/M2)
+device: '0'
+
+# 数据加载线程数 (Windows下建议设为0或1以避免报错，Linux可设为4-8)
+workers: 0
+
+# 优化器: auto, SGD, Adam, AdamW
+optimizer: 'auto'
+
+# 初始学习率 (lr0)
+lr0: 0.01
+
+# 是否使用半精度训练 (FP16)，显卡支持时建议开启
+amp: True
+
+# 实验名称后缀 (会体现在 runs/detect/train_yolov5... 中)
+# 注意：我们在 model_manager.py 中已经处理了项目名，这里主要是为了记录额外信息
+project_name: "yolov5_coco128"

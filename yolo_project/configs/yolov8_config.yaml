@@ -1,0 +1,31 @@
+# YOLOv8 训练参数配置
+
+# 训练轮数 (v8 收敛通常较快，设置 50-100 即可)
+epochs: 50
+
+# 批次大小
+batch: 16
+
+# 输入图像尺寸
+imgsz: 640
+
+# 训练设备
+device: '0'
+
+# 数据加载线程数
+workers: 0
+
+# 优化器
+optimizer: 'auto'
+
+# 初始学习率
+lr0: 0.01
+
+# 提前停止 (Early Stopping) patience: 如果50轮loss不下降则停止
+patience: 50
+
+# 增强参数 (可选，覆盖默认设置)
+# mosaic: 1.0  # 开启马赛克增强
+# mixup: 0.0   # 关闭 mixup
+
+project_name: "yolov8_coco128"

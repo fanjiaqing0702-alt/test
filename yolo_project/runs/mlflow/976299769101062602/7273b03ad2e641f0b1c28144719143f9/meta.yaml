@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/JQ/Python/Qodes/YOLO/yolo_project/runs/mlflow/976299769101062602/7273b03ad2e641f0b1c28144719143f9/artifacts
+end_time: 1763556034480
+entry_point_name: ''
+experiment_id: '976299769101062602'
+lifecycle_stage: active
+run_id: 7273b03ad2e641f0b1c28144719143f9
+run_name: my_experiment
+run_uuid: 7273b03ad2e641f0b1c28144719143f9
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763555954322
+status: 3
+tags: []
+user_id: user
